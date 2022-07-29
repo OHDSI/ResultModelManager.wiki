@@ -37,7 +37,7 @@ The packages themselves will create classes that can perform the required tasks.
 # System Features and Requirements
 
 ## General
-# Package dependencies
+### Package dependencies
 
 The obvious initial dependencies are `R6`, `DatabaseConnector` and `SqlRender`.
 Beyond this the package should be fairly lightweight and should not require packages from outside CRAN.
