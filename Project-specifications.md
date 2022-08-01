@@ -39,7 +39,7 @@ The packages themselves will create classes that can perform the required tasks.
 ## General
 ### Package dependencies
 
-The obvious initial dependencies are `R6`, `DatabaseConnector` and `SqlRender`.
+The obvious initial dependencies are `ParrallelLogger`, `R6`, `DatabaseConnector` and `SqlRender`.
 Beyond this the package should be fairly lightweight and should not require packages from outside CRAN.
 It is not an initial requirement that this package is in CRAN but all development should conform to this unless a requirement makes this impossible.
 
