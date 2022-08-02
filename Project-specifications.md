@@ -114,6 +114,9 @@ getMigrationManager <- function(migrationsPath = system.file("sql", "sql_server"
 }
 ```
 
+It should also be possible to load the manager from a directory structure outside of a package. 
+However, this may have limitations when considering the way sql files are loaded with SqlRender, especially when including scripts that have platform specific changes.
+
 ## Proposed structure of a migration SQL script
 
 ### Naming convention
