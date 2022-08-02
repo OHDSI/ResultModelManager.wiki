@@ -43,9 +43,6 @@ The obvious initial dependencies are `ParrallelLogger`, `R6`, `DatabaseConnector
 Beyond this the package should be fairly lightweight and should not require packages from outside CRAN.
 It is not an initial requirement that this package is in CRAN but all development should conform to this unless a requirement makes this impossible.
 
-### Code style
-This package will be part of HADES and follow the common HADES/OHDSI developer standards for package development.
-
 ## Data Migration Manager (DMM) Class
 The results migrator class will be defined as an `R6` class that has the following base functions:
 
