@@ -17,7 +17,7 @@ Furthermore, as the Strategus package is being developed it has been noted that 
 Any time data models are changed, this breaks any backwards compatibility.
 
 ## Package name
-Work in progress name: ResultsModelManager (RMM or, phonetically, rum).
+Work in progress name: ResultModelManager (RMM or, phonetically, rum).
 
 ## Package purpose
 This goal of package is intended to provide common data model utilities that can be used across OHDSI packages.
